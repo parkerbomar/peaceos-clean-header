@@ -3,6 +3,12 @@
 A flashable SystemUI APK for FYT UIS7862(S) / UMS512 head units with a
 1920×1200 display, based on the PeaceOS `w1920` SystemUI build.
 
+## Preview
+
+![Clean Header Top Bar](images/header-bar.png)
+
+![Full 1920x1200 Home Screen](images/home-screen.png)
+
 ## Requirements — read before flashing
 
 - FYT UIS7862(S) / UMS512, 1920×1200 screen
