@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/system_icons" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <com.syu.view.SDExternalstorage android:layout_gravity="center" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" />
+    <com.syu.view.USBExternalstorage android:layout_gravity="center" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" />
+    <com.syu.view.DvrNoticeView android:layout_gravity="center" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" android:src="@drawable/circle_min" />
+    <ImageView android:layout_gravity="center" android:id="@id/ipod_state_icon" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" android:src="@drawable/ic_ipod_enable" />
+    <com.android.systemui.BatteryMeterView android:id="@id/battery" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" />
+    <ImageView android:layout_gravity="center" android:id="@id/bt_state_icon" android:visibility="gone" android:layout_width="36.0px" android:layout_height="36.0px" android:scaleType="centerInside" android:src="@drawable/ic_bt_online" />
+    <ImageView android:layout_gravity="center" android:id="@id/electric_quantity" android:visibility="gone" android:layout_width="26.0px" android:layout_height="36.0px" android:scaleType="centerInside" />
+    <ImageView android:layout_gravity="center" android:id="@id/signal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" />
+    <ImageView android:layout_gravity="center" android:id="@id/dsic_state_icon" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" android:src="@drawable/ic_disc" />
+    <com.android.systemui.statusbar.phone.StatusIconContainer android:orientation="horizontal" android:id="@id/statusIcons" android:layout_width="match_parent" android:layout_height="44.0px" />
+    <ImageView android:layout_gravity="center" android:id="@id/location_enable" android:visibility="gone" android:layout_width="match_parent" android:layout_height="30.0px" android:src="@drawable/stat_sys_location" />
+    <com.android.systemui.BatteryMeterView android:id="@id/battery" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent" systemui:textAppearance="@style/TextAppearance.StatusBar.Clock" />
+</LinearLayout>

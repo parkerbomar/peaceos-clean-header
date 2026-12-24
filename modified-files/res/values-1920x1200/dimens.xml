@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="notice_icon_size_n">50.0px</dimen>
+    <dimen name="qs_quick_tile_size">146.0px</dimen>
+    <dimen name="qs_tile_height">200.0px</dimen>
+    <dimen name="qs_tile_icon_size">140.0dp</dimen>
+    <dimen name="qs_tile_icon_wifi_scale">1.4</dimen>
+    <dimen name="qs_tile_text_size">32.0dp</dimen>
+    <dimen name="status_bar_clock_size">46.0px</dimen>
+    <dimen name="status_bar_height">100.0px</dimen>
+    <dimen name="status_bar_icon_size">44.0px</dimen>
+    <dimen name="status_bar_padding_end">12.0px</dimen>
+    <dimen name="status_bar_padding_start">12.0px</dimen>
+    <dimen name="status_bar_system_icon_size">38.0px</dimen>
+    <dimen name="status_bar_text_size">32.0px</dimen>
+    <dimen name="statusbar_header_time_height">68.0dp</dimen>
+    <dimen name="statusbar_mounttip_size">32.0px</dimen>
+    <dimen name="statusbar_net_height">50.0px</dimen>
+    <dimen name="statusbar_net_text_size">10.0sp</dimen>
+    <dimen name="statusbar_net_width">70.0dp</dimen>
+    <dimen name="stautsbar_icon_width_back">150.0px</dimen>
+    <dimen name="stautsbar_icon_width_blackscreen">133.0px</dimen>
+    <dimen name="stautsbar_icon_width_home">167.0px</dimen>
+    <dimen name="stautsbar_icon_width_keyupdown">117.0px</dimen>
+    <dimen name="stautsbar_icon_width_menu">167.0px</dimen>
+    <dimen name="stautsbar_icon_width_navi">167.0px</dimen>
+    <dimen name="stautsbar_icon_width_recent">150.0px</dimen>
+    <dimen name="stautsbar_icon_width_split">0.0px</dimen>
+    <dimen name="stautsbar_icon_width_standby">133.0px</dimen>
+    <dimen name="stautsbar_icon_width_vol">127.0px</dimen>
+</resources>

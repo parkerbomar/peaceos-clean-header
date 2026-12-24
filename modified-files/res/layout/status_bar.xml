@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.statusbar.phone.PhoneStatusBarView android:orientation="vertical" android:id="@id/status_bar" android:focusable="false" android:descendantFocusability="afterDescendants" android:layout_width="match_parent" android:layout_height="@dimen/status_bar_height" android:accessibilityPaneTitle="@string/status_bar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res/com.android.systemui">
+    <ImageView android:id="@id/notification_lights_out" android:paddingBottom="2.0dp" android:visibility="gone" android:layout_width="@dimen/status_bar_icon_size" android:layout_height="match_parent" android:src="@drawable/ic_sysbar_lights_out_dot_small" android:scaleType="center" android:paddingStart="@dimen/status_bar_padding_start" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/status_bar_contents" android:background="#cc000000" android:paddingTop="@dimen/status_bar_padding_top" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/status_bar_padding_start" android:paddingEnd="@dimen/status_bar_padding_end">
+        <FrameLayout android:id="@id/status_bar_left_side_framelayout" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <include layout="@layout/heads_up_status_bar_layout" />
+            <LinearLayout android:layout_gravity="center" android:id="@id/status_bar_left_side" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.android.systemui.statusbar.policy.KeyButtonView android:id="@id/back" android:layout_width="84.0px" android:layout_height="match_parent" android:src="@drawable/icon_back" android:scaleType="centerInside" android:layout_weight="0.0" android:contentDescription="@string/accessibility_back" android:paddingTop="4.0px" android:paddingBottom="4.0px" android:paddingStart="10.0px" android:paddingEnd="10.0px" systemui:keyCode="4" />
+                <com.android.systemui.statusbar.policy.KeyButtonView android:id="@id/home" android:layout_width="84.0px" android:layout_height="match_parent" android:src="@drawable/icon_home" android:scaleType="centerInside" android:layout_weight="0.0" android:contentDescription="@string/accessibility_home" android:paddingTop="4.0px" android:paddingBottom="4.0px" android:paddingStart="10.0px" android:paddingEnd="10.0px" systemui:keyCode="3" systemui:keyRepeat="false" />
+                <com.android.systemui.statusbar.policy.KeyButtonView android:id="@id/recent_apps" android:layout_width="84.0px" android:layout_height="match_parent" android:src="@drawable/icon_recent" android:scaleType="centerInside" android:layout_weight="0.0" android:contentDescription="@string/accessibility_recent" android:paddingTop="4.0px" android:paddingBottom="4.0px" android:paddingStart="10.0px" android:paddingEnd="10.0px" />
+                <com.syu.view.Splitscreen android:id="@id/split_screen" android:layout_width="84.0px" android:layout_height="match_parent" android:src="@drawable/icon_splitscreen_n" android:scaleType="centerInside" android:layout_weight="0.0" android:paddingTop="4.0px" android:paddingBottom="4.0px" android:paddingStart="10.0px" android:paddingEnd="10.0px" />
+                <com.syu.view.KeyBtnNavi android:id="@id/navi" android:visibility="gone" android:layout_width="70.0px" android:layout_height="match_parent" android:src="@drawable/ic_sysbar_navi" android:scaleType="centerInside" android:layout_weight="0.0" />
+                <com.syu.view.KeyBtnMoveTaskToBack android:layout_gravity="center_vertical" android:id="@id/projection" android:background="@drawable/projection_btn" android:padding="2.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                <Space android:layout_width="15.0px" android:layout_height="wrap_content" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/app_state_icon" android:padding="2.0dp" android:layout_width="29.0px" android:layout_height="29.0px" android:scaleType="fitXY" android:layout_weight="0.0" />
+                <TextView android:textSize="@dimen/status_bar_text_size" android:textColor="@android:color/white" android:ellipsize="end" android:gravity="center" android:id="@id/channel_name" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxEms="5" android:singleLine="true" android:layout_weight="0.0" />
+                <com.syu.view.DvrNoticeView android:layout_gravity="center_vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:src="@drawable/circle_min" />
+                <ViewStub android:id="@id/operator_name" android:visibility="gone" android:layout="@layout/operator_name" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                <com.android.systemui.statusbar.AlphaOptimizedFrameLayout android:orientation="horizontal" android:id="@id/notification_icon_area" android:visibility="gone" android:clipChildren="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            </LinearLayout>
+        </FrameLayout>
+        <android.widget.Space android:gravity="center" android:id="@id/cutout_space_view" android:layout_width="0.0dp" android:layout_height="match_parent" />
+        <com.android.systemui.statusbar.AlphaOptimizedFrameLayout android:gravity="center" android:orientation="horizontal" android:id="@id/centered_icon_area" android:visibility="gone" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="match_parent" />
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="12.0dp" android:paddingEnd="12.0dp">
+            <TextClock android:textSize="32.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-1.0dp" android:format12Hour="h:mm a" android:format24Hour="HH:mm" />
+            <View android:layout_width="1.0px" android:layout_height="28.0px" android:layout_gravity="center_vertical" android:background="#77FFFFFF" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+            <com.syu.view.VolLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/vol_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" key="status_bar_volume">
+                    <ImageView android:layout_gravity="center" android:id="@id/vol_icon" android:layout_width="36.0px" android:layout_height="36.0px" android:scaleType="centerInside" />
+                    <Space android:layout_width="6.0dp" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/status_bar_text_size" android:textColor="@color/lb_browse_title_color" android:layout_gravity="center" android:id="@id/vol_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </com.syu.view.VolLayout>
+        </LinearLayout>
+        <com.android.keyguard.AlphaOptimizedLinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/system_icon_area" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.syu.view.OutTempView android:textSize="@dimen/status_bar_text_size" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center_vertical" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent" android:singleLine="true" android:layoutDirection="ltr" android:paddingStart="7.0dp" android:paddingEnd="10.0dp" />
+            <Space android:layout_width="7.0dp" android:layout_height="wrap_content" />
+            <com.syu.view.NetViewMultiline android:layout_gravity="center" android:orientation="vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+                <com.syu.view.NetView android:textSize="10.0dp" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/netview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:singleLine="true" />
+                <TextView android:textSize="10.0dp" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/netview_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </com.syu.view.NetViewMultiline>
+            <Space android:layout_width="7.0dp" android:layout_height="wrap_content" />
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="7.0dp" android:paddingEnd="10.0dp">
+                <include layout="@layout/system_icons" />
+            </LinearLayout>
+            <Space android:layout_width="7.0dp" android:layout_height="wrap_content" />
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/menu_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="50.0px" android:paddingStart="7.0dp" android:paddingEnd="10.0dp">
+                <ImageView android:layout_gravity="center" android:layout_width="30.0px" android:layout_height="30.0px" android:src="@drawable/icon_cpu" />
+                <Space android:layout_width="3.0dp" android:layout_height="wrap_content" />
+                <com.syu.custom.CPU android:textSize="@dimen/status_bar_text_size" android:textColor="#ffffffff" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OFF" />
+            </LinearLayout>
+            <Space android:visibility="gone" android:layout_width="7.0dp" android:layout_height="wrap_content" />
+            <com.android.systemui.statusbar.policy.Clock android:textAppearance="@style/TextAppearance.StatusBar.Clock" android:gravity="center_vertical" android:id="@id/clock_time" android:layout_width="0.0px" android:layout_height="0.0px" android:singleLine="true" />
+            <com.android.systemui.statusbar.policy.Clock android:textAppearance="@style/TextAppearance.StatusBar.Clock" android:gravity="center_vertical" android:id="@id/clock" android:layout_width="0.0px" android:layout_height="0.0px" />
+        </com.android.keyguard.AlphaOptimizedLinearLayout>
+    </LinearLayout>
+    <ViewStub android:id="@id/emergency_cryptkeeper_text" android:layout="@layout/emergency_cryptkeeper_text" android:layout_width="wrap_content" android:layout_height="match_parent" />
+    <com.syu.view.MountTip android:textSize="22.0px" android:textColor="@android:color/white" android:gravity="center" android:background="@drawable/system_bar_background" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:singleLine="true" android:paddingEnd="10.0dp" />
+    <TextView android:textSize="0.0px" android:textColor="#ffff0000" android:gravity="center|top" android:id="@id/validate_tip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/status_bar_height" android:text="Please contact the seller to activate!" android:singleLine="true" />
+</com.android.systemui.statusbar.phone.PhoneStatusBarView>
