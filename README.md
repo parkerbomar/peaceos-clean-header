@@ -16,7 +16,7 @@ A flashable SystemUI APK for FYT UIS7862(S) / UMS512 head units with a
   platform test key). This package is signed with the same key so it can
   replace that SystemUI in place. Do not flash it over a stock/vendor-signed
   SystemUI from different firmware — signature mismatch can cause a boot loop.
-- No root required. No bootloader unlock. The USB recovery updater does the copy.
+- No root required. The USB recovery updater does the copy.
 - Back up your current SystemUI first, and keep a known-good rollback ZIP.
 
 ## What it changes
